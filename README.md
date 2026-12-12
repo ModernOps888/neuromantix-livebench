@@ -89,3 +89,9 @@ python -m livebench.show_livebench_result --bench-name live_bench/data_analysis/
 
 The standalone archive formatted according to LiveBench's contribution guidelines is available in this repository:
 - `neuromantix_livebench_submission.zip`
+---
+
+## Published Research & Live Showcase
+
+- **Neuromantix Cortex v5.0-H31 Research Showcase:** [https://infinitytechstack.uk/axiom](https://infinitytechstack.uk/axiom)
+- **Zenodo Preprint v5 (DOI: `10.5281/zenodo.25099292`):** [https://zenodo.org/records/25099292](https://zenodo.org/records/25099292)
