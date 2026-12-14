@@ -10,6 +10,8 @@ Neuromantix is a hybrid neuro-symbolic cognitive architecture that couples neura
 
 Evaluated and graded strictly via LiveBench's official judgment framework (`livebench/gen_ground_truth_judgment.py` and `livebench/show_livebench_result.py`):
 
+> **Archival Baseline Note**: `GPT-4o` and `Claude 3.5 Sonnet` are preserved in the table below as the official historical `2024-11-25` LiveBench reference baseline columns from the original benchmark release.
+
 | Category | Task | Dataset Split | Questions | Neuromantix | GPT-4o | Claude 3.5 Sonnet | Method |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **Reasoning** | `spatial` | `livebench/reasoning` | 50 | **100.0%** | 68.0% | 72.0% | Zero-Shot Euclidean / 3D Solid Geometry |
